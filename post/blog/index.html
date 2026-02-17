@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <title>Blog // My New Hugo Site</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta charset="utf-8" />
+    <meta name="generator" content="Hugo 0.155.3">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="John Doe" />
+    <meta name="description" content="" />
+    <link rel="stylesheet" href="/css/main.min.5b1fcc8902588589c4767187402a3c29f8b8d7a6fdef6d9f8f77045bb0d14fee.css" />
+    
+
+    
+    
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Blog">
+  <meta name="twitter:description" content="你的 MacBook Pro M4 Pro 不需要 CUDA Toolkit，原因很简单：
+CUDA 是 NVIDIA 专有的 GPU 加速框架，只能在 NVIDIA 显卡 上用。 Apple Silicon（M1/M2/M3/M4 系列）用的是 Apple 自家集成 GPU，没有 CUDA 驱动，也不能安装 CUDA Toolkit。 在 macOS &#43; Apple GPU 下，PyTorch 用的是 MPS（Metal Performance Shaders）后端 来加速。 所以你的安装方案是：
+不安装 CUDA（没用） 直接安装支持 MPS 的 PyTorch 版本（pip install torch torchvision torchaudio） 用 .to(“mps”) 或 .to(torch.device(“mps”)) 把模型和数据放到 GPU 上 例如：
+import torch device = torch.device(&#34;mps&#34;) if torch.backends.mps.is_available() else torch.device(&#34;cpu&#34;) print(&#34;Using device:&#34;, device) x = torch.rand(3, 3).to(device) print(x) 这样就能让 M4 Pro 的 GPU 工作了，完全不需要 CUDA Toolkit。">
+
+    <meta property="og:url" content="https://zqzh-zs.github.io/post/blog/">
+  <meta property="og:site_name" content="My New Hugo Site">
+  <meta property="og:title" content="Blog">
+  <meta property="og:description" content="你的 MacBook Pro M4 Pro 不需要 CUDA Toolkit，原因很简单：
+CUDA 是 NVIDIA 专有的 GPU 加速框架，只能在 NVIDIA 显卡 上用。 Apple Silicon（M1/M2/M3/M4 系列）用的是 Apple 自家集成 GPU，没有 CUDA 驱动，也不能安装 CUDA Toolkit。 在 macOS &#43; Apple GPU 下，PyTorch 用的是 MPS（Metal Performance Shaders）后端 来加速。 所以你的安装方案是：
+不安装 CUDA（没用） 直接安装支持 MPS 的 PyTorch 版本（pip install torch torchvision torchaudio） 用 .to(“mps”) 或 .to(torch.device(“mps”)) 把模型和数据放到 GPU 上 例如：
+import torch device = torch.device(&#34;mps&#34;) if torch.backends.mps.is_available() else torch.device(&#34;cpu&#34;) print(&#34;Using device:&#34;, device) x = torch.rand(3, 3).to(device) print(x) 这样就能让 M4 Pro 的 GPU 工作了，完全不需要 CUDA Toolkit。">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="post">
+    <meta property="article:published_time" content="2026-02-18T00:54:00+08:00">
+    <meta property="article:modified_time" content="2026-02-18T00:54:00+08:00">
+
+
+  </head>
+  <body>
+    <header class="app-header">
+      <a href="/"><img class="app-header-avatar" src="/avatar.jpg" alt="John Doe" /></a>
+      <span class="app-header-title">My New Hugo Site</span>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vehicula turpis sit amet elit pretium.</p>
+    </header>
+    <main class="app-container">
+      
+  <article class="post">
+    <header class="post-header">
+      <h1 class ="post-title">Blog</h1>
+      <div class="post-meta">
+        <div>
+          <svg class="icon icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>calendar</title><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          Feb 18, 2026
+        </div>
+        <div>
+          <svg class="icon icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>clock</title><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          1 min read
+        </div>
+      </div>
+    </header>
+    <div class="post-content">
+      <p>你的 <strong>MacBook Pro M4 Pro</strong> 不需要 CUDA Toolkit，原因很简单：</p>
+<ul>
+<li><strong>CUDA</strong> 是 NVIDIA 专有的 GPU 加速框架，只能在 <strong>NVIDIA 显卡</strong> 上用。</li>
+<li>Apple Silicon（M1/M2/M3/M4 系列）用的是 <strong>Apple 自家集成 GPU</strong>，没有 CUDA 驱动，也不能安装 CUDA Toolkit。</li>
+<li>在 macOS + Apple GPU 下，PyTorch 用的是 <strong>MPS（Metal Performance Shaders）后端</strong> 来加速。</li>
+</ul>
+<p>所以你的安装方案是：</p>
+<ul>
+<li><strong>不安装 CUDA</strong>（没用）</li>
+<li>直接安装支持 MPS 的 PyTorch 版本（pip install torch torchvision torchaudio）</li>
+<li>用 .to(&ldquo;mps&rdquo;) 或 .to(torch.device(&ldquo;mps&rdquo;)) 把模型和数据放到 GPU 上</li>
+</ul>
+<p>例如：</p>
+<pre tabindex="0"><code>import torch
+
+device = torch.device(&#34;mps&#34;) if torch.backends.mps.is_available() else torch.device(&#34;cpu&#34;)
+print(&#34;Using device:&#34;, device)
+
+x = torch.rand(3, 3).to(device)
+print(x)
+</code></pre><p>这样就能让 M4 Pro 的 GPU 工作了，完全不需要 CUDA Toolkit。</p>
+<p>我帮你把你这个流程理一下，让它可以直接跑通，和 PyTorch 官方文档一致。</p>
+<p>假设你是 <strong>M4 Pro（Apple Silicon）</strong>，目标是 <strong>用 GPU（MPS）跑 PyTorch</strong>。</p>
+
+    </div>
+    <div class="post-footer">
+      
+    </div>
+  </article>
+
+    </main>
+  </body>
+</html>
