@@ -2,17 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://zqzh-zs.github.io/post/blog/</loc>
-    <lastmod>2026-02-18T00:54:00+08:00</lastmod>
+    <loc>https://example.org/categories/</loc>
   </url><url>
-    <loc>https://zqzh-zs.github.io/</loc>
-    <lastmod>2026-02-18T00:54:00+08:00</lastmod>
+    <loc>https://example.org/</loc>
   </url><url>
-    <loc>https://zqzh-zs.github.io/post/</loc>
-    <lastmod>2026-02-18T00:54:00+08:00</lastmod>
+    <loc>https://example.org/post/</loc>
   </url><url>
-    <loc>https://zqzh-zs.github.io/categories/</loc>
-  </url><url>
-    <loc>https://zqzh-zs.github.io/tags/</loc>
+    <loc>https://example.org/tags/</loc>
   </url>
 </urlset>

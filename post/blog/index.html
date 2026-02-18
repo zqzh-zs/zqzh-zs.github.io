@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-us">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <title>Blog // My New Hugo Site</title>
     <link rel="shortcut icon" href="/favicon.ico" />
     <meta charset="utf-8" />
@@ -20,7 +20,7 @@ CUDA 是 NVIDIA 专有的 GPU 加速框架，只能在 NVIDIA 显卡 上用。 A
 不安装 CUDA（没用） 直接安装支持 MPS 的 PyTorch 版本（pip install torch torchvision torchaudio） 用 .to(“mps”) 或 .to(torch.device(“mps”)) 把模型和数据放到 GPU 上 例如：
 import torch device = torch.device(&#34;mps&#34;) if torch.backends.mps.is_available() else torch.device(&#34;cpu&#34;) print(&#34;Using device:&#34;, device) x = torch.rand(3, 3).to(device) print(x) 这样就能让 M4 Pro 的 GPU 工作了，完全不需要 CUDA Toolkit。">
 
-    <meta property="og:url" content="https://zqzh-zs.github.io/post/blog/">
+    <meta property="og:url" content="http://localhost:1313/post/blog/">
   <meta property="og:site_name" content="My New Hugo Site">
   <meta property="og:title" content="Blog">
   <meta property="og:description" content="你的 MacBook Pro M4 Pro 不需要 CUDA Toolkit，原因很简单：
